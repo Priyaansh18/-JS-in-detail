@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+
+    <title>JS</title>
+
+</head>
+
+<body>
+
+    <ul id="resultlist"> </ul>
+<p id="error_message"> </p>
+
+<p id="result"></p>
+
+    <script>
+
+
+        var sentence = prompt("Enter a sentence: ");
+        let searchword = prompt("Enter a word to search: ");
+        const replaceword = prompt("Enter a word to replce with: ");
+
+        let position = sentence.search(searchword);
+        let newsentence = sentence.replace(searchword, replaceword);
+        let list = document.getElementById("resultlist");
+
+        list.innerHTML = "<li> Original Sentece: " + sentence + "</li>" +
+            "<li> search Sentece: " + searchword + "</li>" +
+            "<li> Position Found at Sentece: " + position + "</li>",
+            "<li> After replace Found at Sentece: " + newsentence + "</li>";
+
+try 
+{    addalert("Welcome Guest!");  }
+
+catch(err) 
+{   document.getElementById("error_message").innnerHTML= err.message;   }
+
+
+const add = (a,b) => a+b ;
+    document.getElementById("result").innnerHTML = add(4,6) ; 
+
+
+
+    </script>
+
+</body>
+
+</html>
